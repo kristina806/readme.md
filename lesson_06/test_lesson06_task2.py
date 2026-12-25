@@ -41,6 +41,7 @@ def test_session_storage_auth():
     driver.get("https://gitflic.ru/user/kfeljg")
     url_user_2 = driver.current_url
 
-    assert url_user_1 != url_user_2
+    assert "login11111" in url_user_1
+    assert "kfeljg" in url_user_2
 
     driver.quit()

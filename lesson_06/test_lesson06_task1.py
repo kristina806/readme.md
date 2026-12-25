@@ -1,3 +1,4 @@
+import os
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
@@ -16,7 +17,10 @@ def test_dynamic_loading():
         EC.visibility_of_element_located((By.CSS_SELECTOR, "#finish h4"))
     )
 
-    driver.save_screenshot("lesson_06/screenshot.png")
+    screenshot_path = os.path.join(
+        os.path.dirname(__file__), "screenshot.png"
+    )
+    driver.save_screenshot(screenshot_path)
 
     assert hello_text.text == "Hello World!"
 
