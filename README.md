@@ -1,4 +1,6 @@
-текст
-
-git commit -m "Remove __pycache__, update README and gitignore"
-git push origin lesson6
+- lesson_01 — основы Python
+- lesson_02 — первые UI-тесты (Selenium)
+- lesson_03 — работа с элементами и формами
+- lesson_04 — unit-тесты (pytest) для StringUtils
+- lesson_05 — навигация, формы, множественные элементы
+- lesson_06 — явные ожидания и работа с cookie
